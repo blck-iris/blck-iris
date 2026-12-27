@@ -10,11 +10,11 @@ That experience still shapes how I work. I like taking a result that looks convi
 
 ### [Brain MRI](https://github.com/blck-iris/explainable-brain-tumor-mri) · What does a high ROC AUC hide?
 
-In our [preprint](https://doi.org/10.64898/2026.08.06.26359900), MobileNetV2 and a three-model ensemble both scored **0.994 ROC AUC** to three decimals. On the 38 test images, MobileNetV2 made two mistakes at the decision threshold and the ensemble made seven. The repo separates the paper's results from the saved run and shows which errors each model made.
+In our [preprint](https://doi.org/10.64898/2026.08.06.26359900), MobileNetV2 and a three-model ensemble both scored **0.994 ROC AUC** to three decimals. On the 38 test images, MobileNetV2 made two mistakes at the decision threshold and the ensemble made seven. In a separate [follow-up experiment](https://github.com/blck-iris/explainable-brain-tumor-mri/blob/main/docs/efficiency.md) on a different split, I grouped visually similar images together and tested smaller models under blur and noise. One warning sign stood out. Under blur, the small augmented classifier correctly rejected only **37.9%** of negative images.
 
 ### [BioEval](https://github.com/blck-iris/bioeval-open-llms) · Would a model still pick the same answer if I moved it from A to C?
 
-I rotated the answer choices and varied the prompt across 2,105 multiple-choice questions. In **30 of 32** model, prompt and task combinations, the model showed a statistically significant preference for certain answer positions.
+I rotated the answer choices and varied the prompt across 2,105 multiple-choice questions. In **30 of 32** model, prompt and task combinations, the position-bias test gave a nominal p-value below 0.05. The [audit](https://github.com/blck-iris/bioeval-open-llms/blob/main/results/REPORT.md) also tracks how often individual answers changed.
 
 ### [ContinualRAG-BEIR](https://github.com/blck-iris/ContinualRAG-BEIR) · What should a search system forget when it runs out of space?
 
